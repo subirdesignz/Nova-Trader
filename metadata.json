@@ -1,0 +1,5 @@
+{
+  "name": "NovaTrader AI",
+  "description": "Advanced AI stock market predictor using Gemini 2.0 Pro with real-time market data grounding.",
+  "requestFramePermissions": []
+}
